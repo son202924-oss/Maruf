@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Biodata</title>
+<style>
+  :root {
+    --bg: #f7f5f2;
+    --card-bg: #ffffff;
+    --text: #2b2b2b;
+    --muted: #6b6b6b;
+    --accent: #3a6351;
+    --accent-hover: #2c4d3f;
+    --line: #e6e3de;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--bg);
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    padding: 24px;
+  }
+
+  .card {
+    background: var(--card-bg);
+    border-radius: 20px;
+    padding: 40px 32px;
+    max-width: 360px;
+    width: 100%;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  }
+
+  .photo {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin: 0 auto 20px;
+    display: block;
+    border: 4px solid var(--bg);
+    box-shadow: 0 0 0 2px var(--accent);
+  }
+
+  .name {
+    font-size: 26px;
+    font-weight: 700;
+    color: var(--text);
+    margin: 0 0 16px;
+  }
+
+  .info-list {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 20px;
+    text-align: left;
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+  }
+
+  .info-list li {
+    display: flex;
+    padding: 10px 4px;
+    font-size: 14px;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .info-list li:last-child {
+    border-bottom: none;
+  }
+
+  .info-list .label {
+    width: 90px;
+    flex-shrink: 0;
+    color: var(--muted);
+    font-weight: 600;
+  }
+
+  .info-list .value {
+    color: var(--text);
+  }
+
+  .subtitle {
+    font-size: 14px;
+    color: var(--muted);
+    margin: 0 0 28px;
+  }
+
+  .store-link {
+    display: inline-block;
+    width: 100%;
+    padding: 14px 20px;
+    background: var(--accent);
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 15px;
+    border-radius: 12px;
+    transition: background 0.2s ease;
+  }
+
+  .store-link:hover {
+    background: var(--accent-hover);
+  }
+</style>
+</head>
+<body>
+
+  <div class="card">
+    <!-- Ganti "maruf.jpeg" dengan nama file foto Anda -->
+    <img class="photo" src="maruf.jpeg" alt="Foto Profil">
+
+    <!-- Ganti dengan nama Anda -->
+    <h1 class="name">Abdul Makrup</h1>
+
+    <ul class="info-list">
+      <li><span class="label">NPM</span><span class="value">24042131014</span></li>
+      <li><span class="label">Matkul</span><span class="value">E-Commerce</span></li>
+      <li><span class="label">Semester</span><span class="value">4</span></li>
+    </ul>
+
+    <p>Password:<h1 class="name">123456789101112</h1></p>
+
+    <!-- Link toko online -->
+    <a class="store-link" href="https://toko-makrup-outdoor.berdu.pw/" target="_blank">Kunjungi Toko Online Saya</a>
+  </div>
+</body>
+</html>
